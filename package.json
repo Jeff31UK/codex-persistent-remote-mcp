@@ -1,0 +1,25 @@
+{
+  "name": "codex-persistent-remote-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server for Codex integration via HTTP/SSE",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "codex-persistent-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "server": "AUTO_EXIT=false node src/index.js",
+    "server:persistent": "AUTO_EXIT=false MCP_API_KEY=${MCP_API_KEY} node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "uuid": "^11.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
